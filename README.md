@@ -1,8 +1,19 @@
-- 👋 Hi, I’m @MrJuanVal
-- 👀 I’m interested in Phyton
-- 🌱 I’m currently learning Lean Yellow Belt and data analysis. 
-- 💞️ I’m looking to collaborate on software development. 
-- 📫 How to reach me Juan.e.vr@gmail.com
+# 👋 Hi, I’m Juan Valdez
+
+**MD (Summa Cum Laude) · PGY-3 Diagnostic Radiology Resident (HRUJMCB / PUCMM)**
+
+### Professional focus
+- Diagnostic Radiology and Medical Imaging
+- Imaging Informatics
+- Medical AI
+
+### Skills and affiliations
+- Google Project Management
+- Scrum Master
+- RSNA Member-in-Training
+
+📫 Contact: Juan.e.vr@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/drjuanval)
 
 <!---
 MrJuanVal/MrJuanVal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
