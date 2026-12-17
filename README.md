@@ -19,7 +19,7 @@ I bridge clinical radiology and technology, translating imaging-workflow needs i
 Open to collaboration on imaging informatics, responsible clinical AI, and privacy-conscious healthcare tools.
 
 📫 Contact: Juan.e.vr@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/drjuanval)
+🔗 [LinkedIn](https://www.linkedin.com/in/drjuanvaldez)
 
 <!---
 MrJuanVal/MrJuanVal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
